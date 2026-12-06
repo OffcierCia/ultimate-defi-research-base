@@ -433,6 +433,7 @@ __________                 ___________           .__           .____    .__     
 - [Manticore](https://github.com/trailofbits/manticore) - Symbolic execution tool on Smart Contracts and Binaries
 - [Slither](https://github.com/crytic/slither) - A Solidity static analysis framework
 - [Adelaide](https://github.com/sec-bit/adelaide) - The SECBIT static analysis extension to Solidity compiler
+- [Deribit Crypto Options Volatility MCP](https://www.mcpstamp.com/free-servers/deribit-crypto-options-vol-mcp/) - Free MCP server for querying Deribit crypto options implied volatility, order books, and funding rates with no API key
 - [solc-verify](https://github.com/SRI-CSL/solidity/) - A modular verifier for Solidity smart contracts
 - [Solidity security blog](https://github.com/sigp/solidity-security-blog) - Comprehensive list of known attack vectors and common anti-patterns
 - [Awesome Buggy ERC20 Tokens](https://github.com/sec-bit/awesome-buggy-erc20-tokens) - A Collection of Vulnerabilities in ERC20 Smart Contracts With Tokens Affected
