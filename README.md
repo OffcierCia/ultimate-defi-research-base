@@ -440,6 +440,8 @@ __________                 ___________           .__           .____    .__     
 - [Piet](https://piet.slock.it) - A visual Solidity architecture analyzer
 - [Dappy](https://dappy.tech) - A no-DNS web browser and name system powered by the blockchain. - added by [Fabcotech](https://github.com/fabcotech)
 - [Ethereum-datafarm](https://github.com/Nerolation/ethereum-datafarm) - Easy-to-use console app for parsing historical event data without requiring an archive node, using the Etherscan API.
+- [Holosol SuperRPC](https://holosol.xyz) - Zero-signup 14-chain Solana and EVM JSON-RPC, WSS, and Yellowstone gRPC gateway with 100x+ batch limits, x402 v2 pay-per-call, and Zero-SDK /x402/claim session URLs
+- [FTL](https://ftl.holosol.xyz) - Real-time 37-DEX Solana LP firehose, on-chain Anchor IDL researcher, and non-custodial atomic lp-zap v4 composer
 
 ## Ethereum Tools
 
