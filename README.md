@@ -240,6 +240,8 @@ Also, x3, [here’s a handy a list of 8 tools to help find, read and analyse res
 - [Vyper: A Security Comparison with Solidity Based on Common Vulnerabilities](https://arxiv.org/pdf/2003.07435.pdf) - This article focuses on well-known and commonly-encountered vulnerabilities in Solidity feature in Vyper’s development environment.
 
 
+- [Lanova AlphaPulse](https://lanovacrypto.com/check/) - Free new-coin safety scanner with PASS / VETOED / NOT CHECKED verdicts
+
 ## Non-Fungible Token (NFT):
 
 - [The Economics of Blockchain-Based Virtual Worlds: A Hedonic Regression Model for Virtual Land](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3932189) - Empirical analysis of land prices in Decentraland.
