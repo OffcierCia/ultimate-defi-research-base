@@ -440,6 +440,7 @@ __________                 ___________           .__           .____    .__     
 - [Piet](https://piet.slock.it) - A visual Solidity architecture analyzer
 - [Dappy](https://dappy.tech) - A no-DNS web browser and name system powered by the blockchain. - added by [Fabcotech](https://github.com/fabcotech)
 - [Ethereum-datafarm](https://github.com/Nerolation/ethereum-datafarm) - Easy-to-use console app for parsing historical event data without requiring an archive node, using the Etherscan API.
+- [nyxsynth-pqc-x402-bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 post-quantum cryptography (NIST FIPS 203/204 and key-committing AES-256-GCM) and HTTP 402 agent-mandate benchmark harness with a public TLA+ audit surface.
 
 ## Ethereum Tools
 
