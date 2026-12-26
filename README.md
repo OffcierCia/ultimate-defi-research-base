@@ -266,6 +266,8 @@ Also, x3, [here’s a handy a list of 8 tools to help find, read and analyse res
 - [EVO Protocol: a Volumetric time based stabilizing pool to make any asset price-stable](https://github.com/sambacha/evo-whitepaper) - Author demonstrates a 
 price surcharge system based on calculated a time-dependent average transfer rate that enables any cryptoasset to be price-stable.
 
+- [What does fully reserved mean for a stablecoin?](https://stablecoinsguide.com/blog/fully-reserved-stablecoin/) - Explains what a fully reserved stablecoin is, what the GENIUS Act, MiCA and NYDFS require, and checks for an issuer's 1:1 claim.
+
 ## Blockchain Governance:
 
 - [Blockchain Governance—A New Way of Organizing Collaborations?](https://pubsonline.informs.org/doi/pdf/10.1287/orsc.2020.1379) - Authors examine what different types of blockchain platforms may emerge, who is involved and impacted by blockchain governance, why actors may want blockchain, when and where blockchain is more effective compared to existing technologies, and how blockchains influence a number of organizational outcomes.
